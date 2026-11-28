@@ -15,5 +15,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/Babu-KG/LEET_CODE/tree/master/0010-regular-expression-matching) |
 | [0013-roman-to-integer](https://github.com/Babu-KG/LEET_CODE/tree/master/0013-roman-to-integer) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0010-regular-expression-matching](https://github.com/Babu-KG/LEET_CODE/tree/master/0010-regular-expression-matching) |
+## Recursion
+|  |
+| ------- |
+| [0010-regular-expression-matching](https://github.com/Babu-KG/LEET_CODE/tree/master/0010-regular-expression-matching) |
 <!---LeetCode Topics End-->
